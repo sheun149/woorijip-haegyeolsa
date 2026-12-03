@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#13264d">
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="우리집해결사 - 가족의 작은 문제를 하나씩 해결하며 집과 가족을 함께 키우는 픽셀 RPG">
 <title>우리집해결사</title>
@@ -3443,6 +3444,14 @@ if (document.readyState === 'loading') {
 }
 
 
+</script>
+<script>
+/* 서비스 워커 등록 — 안드로이드 크롬 '앱 설치'에 필요 */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+}
 </script>
 </body>
 </html>
